@@ -13,11 +13,10 @@ Many of the resources/sources outlined in this guide are freely available, howev
 The first day is about getting access and the tool you will need for development.  
 
 ### Goals
-1. Create a fork of the [ABLATE Repo](https://github.com/UBCHREST/ablate)
-2. Create a private repo in GitHub for the Getting Started Projects for the following days
-3. Download [CLion](https://www.jetbrains.com/clion/) and signup for an academic account (if applicable).  
+1. Use the [Getting Started Repo](https://github.com/UBCHREST/GettingStartedProgrammingInAblate) template to create your own repo.  This is done with the _Use this Template_ button on the [Getting Started Repo Page](https://github.com/UBCHREST/GettingStartedProgrammingInAblate).
+1. Download [CLion](https://www.jetbrains.com/clion/) and signup for an academic account (if applicable).  
    - If you Windows, it is recommended that CLion be installed under/launched from Ubuntu using WSL2.  Step-by-step installation directions for WSL2 can be found in [Microsoft's Site](https://docs.microsoft.com/en-us/windows/wsl/tutorials/gui-apps).  Then install CLion under Ubuntu using the linux install directions.
-4. Clone new Getting Started Projects from GitHub using CLion and create hello world executable.  
+1. Clone new Getting Started Projects from GitHub using CLion and run the day1 executable. 
 
 ## **Day 2:** Getting Ready
 The first day is about getting access and the tool you will need for development.  
